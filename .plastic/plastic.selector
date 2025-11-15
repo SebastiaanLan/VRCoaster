@@ -1,0 +1,4 @@
+repository "VRRollerCoasterSampleProject6.0-main 2025-03-27_11-33-07/VRRollerCoasterSampleProject6.0-main@9071091299008@cloud"
+  path "/"
+    br "/main"
+    co "/main"
